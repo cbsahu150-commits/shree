@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Shree App</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+body {
+  font-family: Arial;
+  background:#f2f2f2;
+  margin:0;
+}
+.header {
+  background:#ff6a00;
+  color:white;
+  text-align:center;
+  padding:15px;
+  font-size:22px;
+}
+.card {
+  background:white;
+  margin:10px;
+  padding:15px;
+  border-radius:10px;
+  box-shadow:0 0 5px gray;
+}
+button {
+  background:#ff6a00;
+  color:white;
+  border:none;
+  padding:10px;
+  width:100%;
+  border-radius:5px;
+  font-size:16px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="header">श्री ऐप – हर समस्या का समाधान</div>
+
+<div class="card">
+<h3>📱 मोबाइल रिपेयर</h3>
+<p>Mobile problem solution, storage, virus, display, battery.</p>
+<button>Open</button>
+</div>
+
+<div class="card">
+<h3>💻 कंप्यूटर रिपेयर</h3>
+<p>Laptop, PC, software, hardware solution.</p>
+<button>Open</button>
+</div>
+
+<div class="card">
+<h3>🏍 बाइक / कार रिपेयर</h3>
+<p>Engine, service, parts, problem solution.</p>
+<button>Open</button>
+</div>
+
+<div class="card">
+<h3>🍳 किचन / खाना</h3>
+<p>All food recipes and cooking guide.</p>
+<button>Open</button>
+</div>
+
+<div class="card">
+<h3>🖨 प्रिंटर रिपेयर</h3>
+<p>Printer error solution guide.</p>
+<button>Open</button>
+</div>
+
+<div class="card">
+<h3>📚 पढ़ाई</h3>
+<p>Kids, students, elders learning content.</p>
+<button>Open</button>
+</div>
+
+<div class="card">
+<h3>📰 न्यूज़</h3>
+<p>Daily news updates.</p>
+<button>Open</button>
+</div>
+
+<div class="card">
+<h3>🆘 Help Center</h3>
+<p>Any problem? Ask solution.</p>
+<button>Open</button>
+</div>
+
+</body>
+</html>
